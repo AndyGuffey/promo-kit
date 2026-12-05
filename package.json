@@ -1,0 +1,38 @@
+{
+  "name": "promo-kit",
+  "version": "0.1.0",
+  "description": "Record a polished product video of your real web app: Playwright drives it, a stage frames it in a phone or laptop with captions, and a synthesised soundtrack lands on every tap.",
+  "license": "MIT",
+  "author": "Andy Guffey (https://www.forwardsoftware.co.nz)",
+  "repository": "github:AndyGuffey/promo-kit",
+  "type": "module",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "stage"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "prepare": "tsc -p tsconfig.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test": "tsc -p tsconfig.json && node --test test/*.test.mjs"
+  },
+  "dependencies": {
+    "playwright": "^1.65.2"
+  },
+  "optionalDependencies": {
+    "sharp": "^0.34.5"
+  },
+  "devDependencies": {
+    "@types/node": "^24.19.2",
+    "typescript": "^5.9.3"
+  }
+}
