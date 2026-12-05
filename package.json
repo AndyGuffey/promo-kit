@@ -1,6 +1,6 @@
 {
   "name": "promo-kit",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Record a polished product video of your real web app: Playwright drives it, a stage frames it in a phone or laptop with captions, and a synthesised soundtrack lands on every tap.",
   "license": "MIT",
   "author": "Andy Guffey (https://www.forwardsoftware.co.nz)",
@@ -29,7 +29,7 @@
     "playwright": "^1.65.2"
   },
   "optionalDependencies": {
-    "sharp": "^0.34.5"
+    "sharp": "^0.35.6"
   },
   "devDependencies": {
     "@types/node": "^24.19.2",
